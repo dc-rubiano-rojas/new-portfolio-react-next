@@ -1,4 +1,6 @@
 export const spanish = {
+  "Feb 2021 — Jun 2022": "Feb 2021 — Jun 2022",
+  "E-commerce backend for district markets with Node.js and PostgreSQL, administrative tools, payments, Azure and Google Cloud Functions.": "Backend de e-commerce para mercados distritales con Node.js y PostgreSQL, herramientas administrativas, pagos, Azure y Google Cloud Functions.",
   "Skip to content": "Saltar al contenido",
   "Work": "Proyectos",
   "Expertise": "Servicios",
