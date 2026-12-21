@@ -27,6 +27,7 @@ const Footer = () => {
         {/* Social icons */}
         <div className="flex gap-5 mt-6 md:mt-0">
           <a
+            aria-label="Daniel on GitHub"
             href="https://github.com/dc-rubiano-rojas"
             target="_blank"
             rel="noopener noreferrer"
@@ -35,6 +36,7 @@ const Footer = () => {
             <FaGithub className="text-2xl" />
           </a>
           <a
+            aria-label="Daniel on LinkedIn"
             href="https://www.linkedin.com/in/daniel-c-rubiano-rojas/"
             target="_blank"
             rel="noopener noreferrer"
@@ -43,6 +45,7 @@ const Footer = () => {
             <FaLinkedin className="text-2xl" />
           </a>
           <a
+            aria-label="Email Daniel"
             href="mailto:dcrubiano01@gmail.com"
             className="hover:text-white hover:scale-110 transition-all duration-300"
           >

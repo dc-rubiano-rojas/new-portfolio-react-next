@@ -1,7 +1,6 @@
 "use client";
 import React, { useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa6";
 
@@ -10,10 +9,13 @@ const EmailSection = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    const fields = new FormData(e.currentTarget);
+    const subject = String(fields.get("subject") || "");
+    const body = String(fields.get("message") || "") +
+      "\n\nReply to: " + String(fields.get("email") || "");
+    window.location.href = "mailto:dcrubiano01@gmail.com?subject=" +
+      encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     setEmailSubmitted(true);
-
-    // Aquí podrías agregar el envío real con API o servicio externo (Resend, Formspree, etc.)
-    setTimeout(() => setEmailSubmitted(false), 3000);
   };
 
   return (
@@ -38,13 +40,12 @@ const EmailSection = () => {
           </h2>
 
           <p className="text-gray-300 mb-8 leading-relaxed max-w-lg">
-            I’m always open to new opportunities, collaborations, or just
-            connecting with other passionate developers.  
-            Feel free to reach out for project ideas, partnerships, or tech discussions.
+            Have a product to build or an engineering role to discuss? Tell me about your team, the problem you want to solve, and your timeline.
           </p>
 
           <div className="flex gap-5">
             <Link
+              aria-label="Daniel on GitHub"
               href="https://github.com/dc-rubiano-rojas"
               target="_blank"
               className="p-3 bg-[#141414]/70 border border-gray-700 rounded-full hover:border-white hover:bg-white/10 transition-all duration-300"
@@ -52,13 +53,15 @@ const EmailSection = () => {
               <FaGithub className="text-2xl text-gray-300 hover:text-white" />
             </Link>
             <Link
-              href="https://www.linkedin.com/in/danielc-rubiano-rojas/"
+              aria-label="Daniel on LinkedIn"
+              href="https://www.linkedin.com/in/daniel-c-rubiano-rojas/"
               target="_blank"
               className="p-3 bg-[#141414]/70 border border-gray-700 rounded-full hover:border-white hover:bg-white/10 transition-all duration-300"
             >
               <FaLinkedin className="text-2xl text-gray-300 hover:text-white" />
             </Link>
             <Link
+              aria-label="Email Daniel"
               href="mailto:dcrubiano01@gmail.com"
               className="p-3 bg-[#141414]/70 border border-gray-700 rounded-full hover:border-white hover:bg-white/10 transition-all duration-300"
             >
@@ -133,12 +136,13 @@ const EmailSection = () => {
               type="submit"
               className="w-full bg-gradient-to-r from-purple-600 to-blue-600 text-white font-medium py-3 rounded-lg hover:opacity-90 transition duration-300"
             >
-              Send Message
+              Open Email Draft
             </button>
 
+            <p className="text-gray-400 text-sm mt-4">This opens your email app. You can also write directly to <a href="mailto:dcrubiano01@gmail.com" className="underline">dcrubiano01@gmail.com</a>.</p>
             {emailSubmitted && (
               <p className="text-green-400 text-sm mt-4 text-center">
-                ✅ Message sent successfully! I’ll get back to you soon.
+                Your email app was requested. Send the draft there, or email dcrubiano01@gmail.com directly.
               </p>
             )}
           </form>

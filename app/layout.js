@@ -4,9 +4,10 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Daniel Camilo Rubiano Rojas | Full-Stack Developer & Cloud Engineer",
+  metadataBase: new URL("https://my-portfolio-psi-smoky.vercel.app"),
+  title: "Daniel Camilo Rubiano Rojas | Full-Stack & AI Engineer",
   description:
-    "Full-Stack Developer specializing in JavaScript, Node.js, NestJS, React, and AWS Cloud. I build scalable web and mobile applications with modern technologies and a focus on performance, UX, and clean architecture.",
+    "Full-Stack & AI Engineer building web applications, conversational agents, and AWS services with TypeScript, React, Node.js, and Python. Based in Colombia and open to remote projects and engineering roles.",
   keywords: [
     "Daniel Rubiano",
     "Full Stack Developer",
@@ -23,9 +24,9 @@ export const metadata = {
   ],
   authors: [{ name: "Daniel Camilo Rubiano Rojas" }],
   openGraph: {
-    title: "Daniel Camilo Rubiano Rojas | Full-Stack Developer & Cloud Engineer",
+    title: "Daniel Camilo Rubiano Rojas | Full-Stack & AI Engineer",
     description:
-      "Portfolio of Daniel Rubiano — Full-Stack Developer with expertise in Node.js, React, and AWS. Explore projects, experience, and contact information.",
+      "Explore Daniel Rubiano’s work in full-stack development, AI agents, and AWS. Professional experience, selected projects, and contact information.",
     url: "https://my-portfolio-psi-smoky.vercel.app/",
     siteName: "Daniel Rubiano Portfolio",
     images: [
@@ -46,7 +47,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <head>
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7865295241961522"
-          crossorigin="anonymous"></script>
+          crossOrigin="anonymous"></script>
       </head>
       <body className={inter.className}>{children}</body>
     </html>

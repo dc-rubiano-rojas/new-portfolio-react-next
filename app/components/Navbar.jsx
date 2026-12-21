@@ -8,6 +8,7 @@ import NavLink from "./NavLink";
 import MenuOverlay from "./MenuOverlay";
 
 const navLinks = [
+  { title: "Services", path: "#services" },
   { title: "About", path: "#about" },
   { title: "Projects", path: "#projects" },
   { title: "Contact", path: "#contact" },
@@ -52,6 +53,8 @@ const NavBar = () => {
         {/* Mobile Button */}
         <div className="block md:hidden">
           <button
+            aria-label={navbarOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={navbarOpen}
             onClick={() => setNavbarOpen(!navbarOpen)}
             className="p-2 text-gray-300 rounded-md border border-gray-600 hover:text-white hover:border-white transition-all"
           >
