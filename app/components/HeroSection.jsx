@@ -1,7 +1,6 @@
 "use client";
 import React from "react";
 import Image from "next/image";
-import { TypeAnimation } from "react-type-animation";
 import Link from "next/link";
 import { motion } from "framer-motion";
 
@@ -28,46 +27,34 @@ const HeroSection = () => {
             </span>
             <br />
 
-            <TypeAnimation
-              sequence={[
-                "Full-Stack Engineer",
-                1500,
-                "Backend Developer",
-                1500,
-                "AI & Cloud Engineer",
-                1500,
-                "Node.js | Python | AWS",
-                1500,
-              ]}
-              wrapper="span"
-              speed={50}
-              repeat={Infinity}
-              className="text-white"
-            />
+            <span className="text-white">Full-Stack & AI Engineer</span>
           </h1>
 
           <p className="text-gray-300 text-lg lg:text-xl mb-10 max-w-2xl mx-auto md:mx-0">
-            I design and build high-performance applications — from scalable backend 
-            architectures to clean, modern front-end experiences. Passionate about 
-            cloud computing, AI-powered solutions, and creating products that deliver 
-            real impact.
+            I build web applications and AI agents that turn business needs into
+            working products. From React interfaces to Node.js APIs and AWS
+            infrastructure, I help teams deliver features and solve production problems.
           </p>
 
+          <p className="text-sm text-cyan-200 mb-6">Based in Colombia · Remote collaboration · English B2 / Spanish</p>
           <div className="flex flex-col sm:flex-row justify-center md:justify-start gap-4 sm:gap-6">
             <Link
               href="#contact"
               className="px-8 py-3 rounded-full bg-gradient-to-r from-purple-600 to-blue-600 text-white font-semibold hover:opacity-90 transition duration-300 shadow-xl shadow-purple-500/30"
             >
-              Let’s Work Together
+              Discuss Your Project
             </Link>
 
             <Link
               href="https://drive.google.com/file/d/1a3iFvVc0RqisJAfrQZ70vEYBUarq3ib-/view?usp=sharing"
               className="px-8 py-3 rounded-full border border-gray-600 text-gray-200 font-semibold hover:bg-gray-800/60 transition duration-300"
             >
-              Download CV
+              View My CV
             </Link>
           </div>
+          <Link href="#projects" className="text-gray-300 underline underline-offset-4 mt-6 hover:text-white">
+            Explore Selected Work
+          </Link>
         </motion.div>
 
         {/* Image Section */}
@@ -77,11 +64,11 @@ const HeroSection = () => {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <div className="relative w-[250px] h-[250px] sm:w-[300px] sm:h-[300px] md:w-[360px] md:h-[360px] lg:w-[420px] lg:h-[420px] bg-gradient-to-tr from-purple-600 to-blue-500 p-[4px] rounded-full shadow-2xl shadow-blue-500/30">
+          <div className="relative w-[250px] h-[250px] sm:w-[300px] sm:h-[300px] md:w-[280px] md:h-[280px] xl:w-[380px] xl:h-[380px] bg-gradient-to-tr from-purple-600 to-blue-500 p-[4px] rounded-full shadow-2xl shadow-blue-500/30">
             <div className="relative w-full h-full rounded-full bg-[#0a0a0a] flex items-center justify-center overflow-hidden">
               <Image
                 src="/images/new-hero-image.jpg"
-                alt="Hero image"
+                alt="Daniel Rubiano, Full-Stack and AI Engineer"
                 fill
                 className="object-cover rounded-full hover:scale-105 transition-transform duration-500"
                 sizes="(max-width: 768px) 60vw, (max-width: 1200px) 40vw, 450px"

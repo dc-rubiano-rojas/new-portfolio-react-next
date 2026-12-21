@@ -53,9 +53,9 @@ const SKILLS_TABS = [
     title: "AI & Machine Learning",
     content: (
       <ul className="list-disc list-inside text-gray-300 space-y-1">
-        <li>OpenAI, Groq LLMs, LangChain</li>
-        <li>HuggingFace Transformers</li>
-        <li>MFCC, Custom Vision, ML Pipelines</li>
+        <li>OpenAI, Groq LLMs, LangChain, LangGraph</li>
+        <li>Conversational agents, tool workflows, context and memory</li>
+        <li>PyTorch, Librosa, MFCC, Azure Custom Vision</li>
       </ul>
     ),
   },
@@ -80,6 +80,7 @@ export default function SkillsTabs() {
 
         {/* Left arrow */}
         <button
+          aria-label="Scroll skill categories left"
           onClick={() => scroll("left")}
           className="p-2 rounded-full bg-gray-800 text-gray-300 hover:bg-gray-700 transition hidden sm:flex"
         >
@@ -95,6 +96,7 @@ export default function SkillsTabs() {
           {SKILLS_TABS.map((tab) => (
             <button
               key={tab.id}
+              aria-pressed={active === tab.id}
               onClick={() => setActive(tab.id)}
               className={`flex-shrink-0 px-5 py-2 rounded-full text-sm font-semibold transition whitespace-nowrap ${
                 active === tab.id
@@ -109,6 +111,7 @@ export default function SkillsTabs() {
 
         {/* Right arrow */}
         <button
+          aria-label="Scroll skill categories right"
           onClick={() => scroll("right")}
           className="p-2 rounded-full bg-gray-800 text-gray-300 hover:bg-gray-700 transition hidden sm:flex"
         >
