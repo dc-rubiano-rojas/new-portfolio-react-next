@@ -4,6 +4,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
+  icons: { icon: [{ url: "/favicon.ico?v=dr2", sizes: "any" }, { url: "/icon.png?v=dr2", type: "image/png", sizes: "64x64" }], shortcut: "/favicon.ico?v=dr2", apple: "/apple-icon.png?v=dr2" },
   metadataBase: new URL("https://my-portfolio-psi-smoky.vercel.app"),
   title: "Daniel Camilo Rubiano Rojas | Full-Stack & AI Engineer",
   description:
